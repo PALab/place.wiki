@@ -1,4 +1,4 @@
-We recommend manually installing the following dependencies prior to installation of PyPAL:
+We recommend manually installing the following dependencies prior to installation of PLACE:
 
 * Obspy ([https://github.com/obspy/obspy/wiki](https://github.com/obspy/obspy/wiki))
 * Numpy ([https://github.com/numpy/numpy](https://github.com/numpy/numpy))
