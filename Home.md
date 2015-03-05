@@ -4,7 +4,7 @@ It provides driver modules for automating laboratory instruments, example implem
 
 A goal of PLACE is to develop a repository of instrument drivers for laboratory automation.  In addition, rapid development of compatible processing software will streamline laboratory activity from acquisition through data analysis.  
 
-The analysis module for visualizing PLACE data can now be downloaded independently through the [PALplots module](https://github.com/PALab/PALplots). 
+The analysis module for visualizing PLACE data can now be downloaded independently through the [PALplots package](https://github.com/PALab/PALplots). 
 
 ### Citing PLACE:
 If you use PLACE for work resulting in a publication, please acknowledge the package by citing the following paper:
