@@ -27,3 +27,8 @@ Finally, execute the bash profile:
 ```bash
 source ~/.bash_profile
 ```
+and install as normal.
+```bash
+cd /usr/local/PLACE
+python setup.py develop -N -U --verbose
+```
