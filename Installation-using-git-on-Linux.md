@@ -13,22 +13,12 @@ python setup.py develop -N -U --verbose
 
 To install globally (for all users) on a Linux machine:
 ```bash
-mkdir /usr/local/PLACE
-git clone https://github.com/PALab/PLACE.git /usr/local/PLACE
+mkdir /usr/local/lib/python2.7/site-packages/
+git clone https://github.com/PALab/PLACE.git /usr/local/lib/python2.7/site-packages/
 ```
 
-In your ```~/.bash_profile``` append the following to your PATH:
-```bash
-:$HOME/usr/local/PLACE/bin
-```
-and save the file. 
-
-Finally, execute the bash profile:
-```bash
-source ~/.bash_profile
-```
 and install as normal.
 ```bash
-cd /usr/local/PLACE
+cd /usr/local/lib/python2.7/site-packages/
 python setup.py develop -N -U --verbose
 ```
