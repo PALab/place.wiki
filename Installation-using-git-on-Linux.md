@@ -13,12 +13,12 @@ python setup.py develop -N -U --verbose
 
 To install globally (for all users) on a Linux machine:
 ```bash
-mkdir /usr/local/lib/python2.7/site-packages/
-git clone https://github.com/PALab/PLACE.git /usr/local/lib/python2.7/site-packages/
+mkdir /usr/local/PLACE
+git clone https://github.com/PALab/PLACE.git /usr/local/PLACE/
 ```
 
 and install as normal.
 ```bash
-cd /usr/local/lib/python2.7/site-packages/
+cd /usr/local/PLACE/
 python setup.py develop -N -U --verbose
 ```
