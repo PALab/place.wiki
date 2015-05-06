@@ -9,4 +9,4 @@ The analysis module for visualizing PLACE data can now be downloaded independent
 ### Citing PLACE:
 If you use PLACE for work resulting in a publication, please acknowledge the package by citing the following paper:
 
-Johnson, Jami L., Henrik tom Wörden, and Kasper van Wijk. "[PLACE An Open-Source Python Package for Laboratory Automation, Control, and Experimentation](http://jla.sagepub.com/content/early/2014/10/07/2211068214553022.abstract)." Journal of laboratory automation (2014): 2211068214553022.
+Johnson, Jami L., Henrik tom Wörden, and Kasper van Wijk. "[PLACE An Open-Source Python Package for Laboratory Automation, Control, and Experimentation](http://jla.sagepub.com/content/20/1/10)." Journal of laboratory automation (2014): 2211068214553022.
